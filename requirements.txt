@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+openai
+langchain
+langchain-chroma
+langchain-openai
+chromadb
+python-dotenv
+pandas
+python-multipart
